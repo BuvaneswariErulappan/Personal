@@ -1,0 +1,18 @@
+{
+    "input_file": "C:\\projects\\smart-delivery-eta\\data\\raw\\deliveries.csv",
+    "original_row_count": 20100,
+    "valid_row_count": 19700,
+    "invalid_row_count": 400,
+    "duplicate_count": 100,
+    "invalid_timestamp_count": 51,
+    "missing_gps_count": 202,
+    "invalid_latitude_count": 0,
+    "invalid_longitude_count": 0,
+    "invalid_distance_count": 50,
+    "invalid_eta_count": 0,
+    "invalid_traffic_count": 0,
+    "invalid_weather_count": 0,
+    "invalid_vehicle_count": 0,
+    "missing_columns": [],
+    "extra_columns": []
+}
