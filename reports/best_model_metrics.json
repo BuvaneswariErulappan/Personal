@@ -1,0 +1,36 @@
+{
+    "model_name": "GradientBoostingRegressor",
+    "target": "actual_eta_minutes",
+    "random_state": 42,
+    "test_size": 0.2,
+    "hyperparameters": {
+        "n_estimators": 150,
+        "learning_rate": 0.05,
+        "max_depth": 4
+    },
+    "metrics": {
+        "mae": 2.466621752257277,
+        "rmse": 3.10375836249196,
+        "r2": 0.9614533941648509
+    },
+    "numeric_features": [
+        "pickup_latitude",
+        "pickup_longitude",
+        "dropoff_latitude",
+        "dropoff_longitude",
+        "distance_km",
+        "distance_log",
+        "hour",
+        "day_of_week",
+        "is_weekend",
+        "is_rush_hour",
+        "latitude_difference",
+        "longitude_difference"
+    ],
+    "categorical_features": [
+        "traffic_level",
+        "weather",
+        "vehicle_type",
+        "time_of_day"
+    ]
+}
